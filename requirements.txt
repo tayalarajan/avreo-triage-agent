@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-openai
+pydantic
+pandas
+python-dotenv
+pytest
+rich
+ruff

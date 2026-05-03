@@ -1,0 +1,21 @@
+id,predicted_category,benchmark_category,category_match,predicted_priority,benchmark_priority,priority_match,predicted_route_to,benchmark_route_to,route_match,predicted_needs_human_review,benchmark_needs_human_review,review_match,matched_fields_count,total_fields,strict_record_match,mismatched_fields,notes
+MSG-001,EMERGENCY,BOOKING,False,P1,P3,False,Dispatch,Dispatch,True,True,False,False,1,4,False,"category,priority,needs_human_review","mismatch: category, priority, needs_human_review"
+MSG-002,EMERGENCY,EMERGENCY,True,P1,P1,True,Dispatch,Dispatch,True,True,False,False,3,4,False,needs_human_review,mismatch: needs_human_review
+MSG-003,OUT_OF_SCOPE,OUT_OF_SCOPE,True,P3,P3,True,Customer Care,Customer Care,True,False,False,True,4,4,True,,match
+MSG-004,COMPLAINT,COMPLAINT,True,P3,P2,False,Customer Care,Customer Care + Accounts,False,True,True,True,2,4,False,"priority,route_to","mismatch: priority, route_to"
+MSG-005,QUOTE,QUOTE,True,P3,P3,True,Sales,Sales,True,False,False,True,4,4,True,,match
+MSG-006,EMERGENCY,EMERGENCY,True,P1,P1,True,Dispatch,Dispatch,True,False,False,True,4,4,True,,match
+MSG-007,OUT_OF_SCOPE,OUT_OF_SCOPE,True,P3,P3,True,Customer Care,Customer Care,True,True,True,True,4,4,True,,match
+MSG-008,QUOTE,QUOTE,True,P3,P3,True,Sales,Sales,True,True,True,True,4,4,True,,match
+MSG-009,BOOKING,BOOKING,True,P2,P2,True,Dispatch,Dispatch,True,False,False,True,4,4,True,,match
+MSG-010,QUOTE,QUOTE,True,P3,P3,True,Sales,Sales,True,True,True,True,4,4,True,,match
+MSG-011,OUT_OF_SCOPE,OUT_OF_SCOPE,True,P3,P3,True,Customer Care,Customer Care,True,False,False,True,4,4,True,,match
+MSG-012,BOOKING,BOOKING,True,P3,P3,True,Dispatch,Dispatch,True,False,False,True,4,4,True,,match
+MSG-013,OUT_OF_SCOPE,OUT_OF_SCOPE,True,P3,P3,True,Customer Care,Customer Care,True,True,True,True,4,4,True,,match
+MSG-014,EMERGENCY,EMERGENCY,True,P1,P1,True,Dispatch,Dispatch,True,False,False,True,4,4,True,,match
+MSG-015,BILLING,BILLING,True,P3,P3,True,Accounts,Accounts,True,False,False,True,4,4,True,,match
+MSG-016,QUOTE,QUOTE,True,P3,P3,True,Sales,Sales,True,False,True,False,3,4,False,needs_human_review,mismatch: needs_human_review
+MSG-017,COMPLAINT,COMPLAINT,True,P3,P2,False,Customer Care,Customer Care,True,True,True,True,3,4,False,priority,mismatch: priority
+MSG-018,EMERGENCY,EMERGENCY,True,P1,P1,True,Dispatch,Dispatch,True,True,True,True,4,4,True,,match
+MSG-019,BILLING,BILLING,True,P2,P2,True,Accounts,Accounts,True,True,True,True,4,4,True,,match
+MSG-020,QUOTE,QUOTE,True,P3,P3,True,Sales,Sales,True,False,False,True,4,4,True,,match

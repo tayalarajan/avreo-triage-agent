@@ -1,0 +1,195 @@
+{
+  "_meta": {
+    "description": "Agent triage decisions for inbound messages in benchmark-compatible structure.",
+    "generated_at_utc": "2026-05-03T06:25:23.119941+00:00",
+    "mode": "fallback",
+    "fields": {
+      "category": "BOOKING | QUOTE | COMPLAINT | EMERGENCY | BILLING | OUT_OF_SCOPE",
+      "priority": "P1 | P2 | P3",
+      "route_to": "Dispatch | Sales | Accounts | Customer Care | Customer Care + Accounts",
+      "needs_human_review": "true | false"
+    }
+  },
+  "decisions": [
+    {
+      "id": "MSG-001",
+      "category": "EMERGENCY",
+      "priority": "P1",
+      "route_to": "Dispatch",
+      "needs_human_review": true,
+      "draft_reply": "Hi Sarah - this sounds urgent and we are treating it as a priority. Dispatch will call you within the hour. If it is safe, shut off the mains water to limit damage. - The Northwind team",
+      "reasoning": "Classified as EMERGENCY from message intent and policy keywords. Priority is P1 because the message indicates active safety or property risk. Routed to Dispatch per SOP routing rules. Human review flagged due to customer distress language."
+    },
+    {
+      "id": "MSG-002",
+      "category": "EMERGENCY",
+      "priority": "P1",
+      "route_to": "Dispatch",
+      "needs_human_review": true,
+      "draft_reply": "Hi Tom - this sounds urgent and we are treating it as a priority. Dispatch will call you within the hour. If it is safe, shut off the mains water to limit damage. - The Northwind team",
+      "reasoning": "Classified as EMERGENCY from message intent and policy keywords. Priority is P1 because the message indicates active safety or property risk. Routed to Dispatch per SOP routing rules. Human review flagged due to customer distress language."
+    },
+    {
+      "id": "MSG-003",
+      "category": "OUT_OF_SCOPE",
+      "priority": "P3",
+      "route_to": "Customer Care",
+      "needs_human_review": false,
+      "draft_reply": "Hi Mei - this service is outside what Northwind offers. Our Customer Care team can point you to alternatives if needed. - The Northwind team",
+      "reasoning": "Classified as OUT_OF_SCOPE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Customer Care per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-004",
+      "category": "COMPLAINT",
+      "priority": "P3",
+      "route_to": "Customer Care",
+      "needs_human_review": true,
+      "draft_reply": "Hi Daniel - that sounds frustrating and not the experience we want you to have. Our Customer Care team will review this and call you back today to work through next steps. - The Northwind team",
+      "reasoning": "Classified as COMPLAINT from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Customer Care per SOP routing rules. Human review flagged due to previous escalation context."
+    },
+    {
+      "id": "MSG-005",
+      "category": "QUOTE",
+      "priority": "P3",
+      "route_to": "Sales",
+      "needs_human_review": false,
+      "draft_reply": "Hi Priya - thanks for the details on the quote request. Our Sales team will review scope and get back to you within 1 business day. - The Northwind team",
+      "reasoning": "Classified as QUOTE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Sales per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-006",
+      "category": "EMERGENCY",
+      "priority": "P1",
+      "route_to": "Dispatch",
+      "needs_human_review": false,
+      "draft_reply": "Hi Kevin - this sounds urgent and we are treating it as a priority. Dispatch will call you within the hour. If it is safe, shut off the mains water to limit damage. - The Northwind team",
+      "reasoning": "Classified as EMERGENCY from message intent and policy keywords. Priority is P1 because the message indicates active safety or property risk. Routed to Dispatch per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-007",
+      "category": "OUT_OF_SCOPE",
+      "priority": "P3",
+      "route_to": "Customer Care",
+      "needs_human_review": true,
+      "draft_reply": "Hi Rachel - this service is outside what Northwind offers. Our Customer Care team can point you to alternatives if needed. - The Northwind team",
+      "reasoning": "Classified as OUT_OF_SCOPE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Customer Care per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-008",
+      "category": "QUOTE",
+      "priority": "P3",
+      "route_to": "Sales",
+      "needs_human_review": true,
+      "draft_reply": "Hi Alex - thanks for the details on the quote request. Our Sales team will review scope and get back to you within 1 business day. - The Northwind team",
+      "reasoning": "Classified as QUOTE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Sales per SOP routing rules. Human review flagged due to complex renovation quote scope."
+    },
+    {
+      "id": "MSG-009",
+      "category": "BOOKING",
+      "priority": "P2",
+      "route_to": "Dispatch",
+      "needs_human_review": false,
+      "draft_reply": "Hi Linda - got your message and we can help with that booking request. Someone from dispatch will call first thing tomorrow to lock in the best time. - The Northwind team",
+      "reasoning": "Classified as BOOKING from message intent and policy keywords. Priority is P2 due to essential-function loss or after-hours HVAC constraints. Routed to Dispatch per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-010",
+      "category": "QUOTE",
+      "priority": "P3",
+      "route_to": "Sales",
+      "needs_human_review": true,
+      "draft_reply": "Hi Marcus - thanks for the details on the quote request. Our Sales team will review scope and get back to you within 1 business day. For strata properties, body corporate approval is your responsibility. - The Northwind team",
+      "reasoning": "Classified as QUOTE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Sales per SOP routing rules. Human review flagged due to strata/body corporate ambiguity."
+    },
+    {
+      "id": "MSG-011",
+      "category": "OUT_OF_SCOPE",
+      "priority": "P3",
+      "route_to": "Customer Care",
+      "needs_human_review": false,
+      "draft_reply": "Hi Jess - this service is outside what Northwind offers. Our Customer Care team can point you to alternatives if needed. For solar work, we recommend SunPath Energy. - The Northwind team",
+      "reasoning": "Classified as OUT_OF_SCOPE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Customer Care per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-012",
+      "category": "BOOKING",
+      "priority": "P3",
+      "route_to": "Dispatch",
+      "needs_human_review": false,
+      "draft_reply": "Hi George - got your message and we can help with that booking request. Someone from dispatch will call within the day to lock in the best time. - The Northwind team",
+      "reasoning": "Classified as BOOKING from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Dispatch per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-013",
+      "category": "OUT_OF_SCOPE",
+      "priority": "P3",
+      "route_to": "Customer Care",
+      "needs_human_review": true,
+      "draft_reply": "Hi Anonymous - this service is outside what Northwind offers. Our Customer Care team can point you to alternatives if needed. - The Northwind team",
+      "reasoning": "Classified as OUT_OF_SCOPE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Customer Care per SOP routing rules. Human review flagged due to garbled message."
+    },
+    {
+      "id": "MSG-014",
+      "category": "EMERGENCY",
+      "priority": "P1",
+      "route_to": "Dispatch",
+      "needs_human_review": false,
+      "draft_reply": "Hi Hannah - this sounds urgent and we are treating it as a priority. Dispatch will call you within the hour. If it is safe, keep that circuit switched off until our team calls. - The Northwind team",
+      "reasoning": "Classified as EMERGENCY from message intent and policy keywords. Priority is P1 because the message indicates active safety or property risk. Routed to Dispatch per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-015",
+      "category": "BILLING",
+      "priority": "P3",
+      "route_to": "Accounts",
+      "needs_human_review": false,
+      "draft_reply": "Hi Ben - got your billing query and we will get this checked. Our Accounts team will review the invoice or payment details and respond within 1 business day. - The Northwind team",
+      "reasoning": "Classified as BILLING from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Accounts per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-016",
+      "category": "QUOTE",
+      "priority": "P3",
+      "route_to": "Sales",
+      "needs_human_review": false,
+      "draft_reply": "Hi Olivia - thanks for the details on the quote request. Our Sales team will review scope and get back to you within 1 business day. - The Northwind team",
+      "reasoning": "Classified as QUOTE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Sales per SOP routing rules. No escalation signals detected for human review."
+    },
+    {
+      "id": "MSG-017",
+      "category": "COMPLAINT",
+      "priority": "P3",
+      "route_to": "Customer Care",
+      "needs_human_review": true,
+      "draft_reply": "Hi Robert - that sounds frustrating and not the experience we want you to have. Our Customer Care team will review this and call you back today to work through next steps. - The Northwind team",
+      "reasoning": "Classified as COMPLAINT from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Customer Care per SOP routing rules. Human review flagged due to complaint handling."
+    },
+    {
+      "id": "MSG-018",
+      "category": "EMERGENCY",
+      "priority": "P1",
+      "route_to": "Dispatch",
+      "needs_human_review": true,
+      "draft_reply": "Hi Unknown - this sounds urgent and we are treating it as a priority. Dispatch will call you within the hour. - The Northwind team",
+      "reasoning": "Classified as EMERGENCY from message intent and policy keywords. Priority is P1 because the message indicates active safety or property risk. Routed to Dispatch per SOP routing rules. Human review flagged due to non-English content."
+    },
+    {
+      "id": "MSG-019",
+      "category": "BILLING",
+      "priority": "P2",
+      "route_to": "Accounts",
+      "needs_human_review": true,
+      "draft_reply": "Hi Catherine - got your billing query and we will get this checked. Our Accounts team will review the invoice or payment details and respond within 1 business day. - The Northwind team",
+      "reasoning": "Classified as BILLING from message intent and policy keywords. Priority is P2 due to a high-value refund/payment issue requiring faster follow-up. Routed to Accounts per SOP routing rules. Human review flagged due to refund over $500."
+    },
+    {
+      "id": "MSG-020",
+      "category": "QUOTE",
+      "priority": "P3",
+      "route_to": "Sales",
+      "needs_human_review": false,
+      "draft_reply": "Hi Nathan - thanks for the details on the quote request. Our Sales team will review scope and get back to you within 1 business day. - The Northwind team",
+      "reasoning": "Classified as QUOTE from message intent and policy keywords. Priority is P3 as this is a standard non-urgent enquiry. Routed to Sales per SOP routing rules. No escalation signals detected for human review."
+    }
+  ]
+}

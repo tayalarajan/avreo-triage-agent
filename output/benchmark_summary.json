@@ -1,0 +1,171 @@
+{
+  "_meta": {
+    "description": "Per-record strict match and per-field match summary against benchmark.",
+    "generated_at_utc": "2026-05-03T06:25:23.129446+00:00"
+  },
+  "overall": {
+    "total_records": 20,
+    "strict_record_matches": 15,
+    "strict_record_mismatches": 5,
+    "strict_accuracy": 0.75,
+    "category_accuracy": 0.95,
+    "priority_accuracy": 0.85,
+    "route_accuracy": 0.95,
+    "review_accuracy": 0.85,
+    "mismatch_ids": [
+      "MSG-001",
+      "MSG-002",
+      "MSG-004",
+      "MSG-016",
+      "MSG-017"
+    ]
+  },
+  "per_record": [
+    {
+      "id": "MSG-001",
+      "matched_fields_count": 1,
+      "total_fields": 4,
+      "strict_record_match": false,
+      "mismatched_fields": "category,priority,needs_human_review"
+    },
+    {
+      "id": "MSG-002",
+      "matched_fields_count": 3,
+      "total_fields": 4,
+      "strict_record_match": false,
+      "mismatched_fields": "needs_human_review"
+    },
+    {
+      "id": "MSG-003",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-004",
+      "matched_fields_count": 2,
+      "total_fields": 4,
+      "strict_record_match": false,
+      "mismatched_fields": "priority,route_to"
+    },
+    {
+      "id": "MSG-005",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-006",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-007",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-008",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-009",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-010",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-011",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-012",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-013",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-014",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-015",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-016",
+      "matched_fields_count": 3,
+      "total_fields": 4,
+      "strict_record_match": false,
+      "mismatched_fields": "needs_human_review"
+    },
+    {
+      "id": "MSG-017",
+      "matched_fields_count": 3,
+      "total_fields": 4,
+      "strict_record_match": false,
+      "mismatched_fields": "priority"
+    },
+    {
+      "id": "MSG-018",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-019",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    },
+    {
+      "id": "MSG-020",
+      "matched_fields_count": 4,
+      "total_fields": 4,
+      "strict_record_match": true,
+      "mismatched_fields": ""
+    }
+  ],
+  "per_field_accuracy": {
+    "category": 0.95,
+    "priority": 0.85,
+    "route_to": 0.95,
+    "needs_human_review": 0.85
+  }
+}
